@@ -3,6 +3,7 @@
 import { useState, useMemo } from 'react'
 import type { Stage } from '@/lib/grammar-types'
 import type { ProgressData } from '@/hooks/use-progress'
+import { toeicVocabulary } from '@/lib/toeic-vocabulary'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
@@ -26,6 +27,7 @@ import {
   CheckCircle,
   ArrowRight,
   Target,
+  BookMarked,
 } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { cn } from '@/lib/utils'
@@ -85,9 +87,10 @@ interface HomeViewProps {
   stages: Stage[]
   progress: Record<string, ProgressData>
   onSelectLesson: (stageId: string, lessonId: string) => void
+  onShowVocabulary?: () => void
 }
 
-export function HomeView({ stages, progress, onSelectLesson }: HomeViewProps) {
+export function HomeView({ stages, progress, onSelectLesson, onShowVocabulary }: HomeViewProps) {
   const totalLessons = stages.reduce((sum, s) => sum + s.lessons.length, 0)
   const completedLessons = Object.values(progress).filter((p) => p.completed).length
   const overallProgress = totalLessons > 0 ? Math.round((completedLessons / totalLessons) * 100) : 0
@@ -437,6 +440,76 @@ export function HomeView({ stages, progress, onSelectLesson }: HomeViewProps) {
           })}
         </div>
       </div>
+
+      {/* TOEIC Vocabulary Section */}
+      {onShowVocabulary && (
+        <motion.div
+          initial={{ opacity: 0, y: 15 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2, duration: 0.4 }}
+          className="space-y-4"
+        >
+          <div className="flex items-center justify-between">
+            <h2 className="flex items-center gap-2 text-xl font-bold">
+              <BookMarked className="h-5 w-5 text-teal-500" />
+              Từ vựng TOEIC
+            </h2>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={onShowVocabulary}
+              className="gap-1.5"
+            >
+              Xem tất cả
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Button>
+          </div>
+          <p className="text-sm text-muted-foreground -mt-2">
+            600 từ vựng TOEIC thông dụng theo 20 chủ đề
+          </p>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {toeicVocabulary.slice(0, 4).map((topic, index) => {
+              const borderColors = ['border-l-emerald-500', 'border-l-amber-500', 'border-l-rose-500', 'border-l-violet-500']
+              const textColors = ['text-emerald-600 dark:text-emerald-400', 'text-amber-600 dark:text-amber-400', 'text-rose-600 dark:text-rose-400', 'text-violet-600 dark:text-violet-400']
+              const bgColors = ['bg-emerald-50 dark:bg-emerald-950/30', 'bg-amber-50 dark:bg-amber-950/30', 'bg-rose-50 dark:bg-rose-950/30', 'bg-violet-50 dark:bg-violet-950/30']
+              return (
+                <motion.div
+                  key={topic.id}
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                >
+                  <Card
+                    className={cn('border-l-4 cursor-pointer transition-shadow hover:shadow-md', borderColors[index])}
+                    onClick={onShowVocabulary}
+                  >
+                    <CardHeader className={cn('pb-2', bgColors[index])}>
+                      <CardTitle className="text-sm font-semibold">{topic.name}</CardTitle>
+                      <p className={cn('text-xs', textColors[index])}>{topic.nameVi}</p>
+                    </CardHeader>
+                    <CardContent className="pt-2 pb-3">
+                      <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
+                        <BookOpen className="h-3.5 w-3.5" />
+                        <span>{topic.words.length} từ vựng</span>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              )
+            })}
+          </div>
+          <div className="text-center">
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={onShowVocabulary}
+              className="text-muted-foreground gap-1.5"
+            >
+              Xem thêm 16 chủ đề khác
+              <ChevronRight className="h-4 w-4" />
+            </Button>
+          </div>
+        </motion.div>
+      )}
 
       {/* Quick Stats */}
       <Separator />

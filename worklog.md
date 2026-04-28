@@ -368,3 +368,230 @@ Stage Summary:
 - All known bugs fixed
 - Lint passes with no errors
 - App running correctly at localhost:3000
+
+---
+Task ID: 9
+Agent: Content Developer
+Task: Rewrite Stage 1 grammar data file to use Vietnamese explanations consistently
+
+Work Log:
+- Rewrote the ENTIRE `/src/lib/grammar-stage1.ts` file with Vietnamese explanations
+- Changed ALL `content` fields from English to Vietnamese
+- Changed ALL `keyPoints` fields from English to Vietnamese (with English grammar terms in parentheses where helpful)
+- Changed ALL quiz `explanation` fields from English to Vietnamese
+- Changed stage `description` and lesson `description` fields to Vietnamese
+- Kept all `examples` unchanged (already bilingual english+vietnamese)
+- Kept the same file structure, import, and export
+- Kept all lesson IDs and titles unchanged
+- Added NEW lesson 9: "Nhận diện loại từ" (How to Identify Parts of Speech) at the end
+  - id: 's1-l9', title: 'Nhận diện loại từ', titleVi: 'Cách nhận diện loại từ trong câu'
+  - 8 subtopics: Nhận diện danh từ, Nhận diện động từ, Nhận diện tính từ, Nhận diện trạng từ, Nhận diện đại từ, Nhận diện giới từ, Nhận diện liên từ, Mẹo nhận diện nhanh trong câu
+  - 4 quiz questions with Vietnamese explanations
+  - Each subtopic has 3 examples and 4 key points
+- Lint passed with no errors
+- App running correctly at localhost:3000
+
+Files Modified:
+- `src/lib/grammar-stage1.ts` — Complete rewrite of all content/keyPoints/explanations to Vietnamese; added lesson 9
+
+---
+Task ID: 10
+Agent: Content Localizer
+Task: Rewrite Stage 2 grammar data file to use Vietnamese explanations consistently
+
+Work Log:
+- Read existing `/src/lib/grammar-stage2.ts` (780 lines, 7 lessons)
+- Rewrote the ENTIRE file with all `content`, `keyPoints`, and quiz `explanation` fields translated to Vietnamese
+- Changes made per field type:
+  - `title` — Kept English (unchanged)
+  - `content` — All 25 subtopic descriptions translated from English to Vietnamese
+  - `keyPoints` — All key points translated to Vietnamese with English grammar terms kept in parentheses where helpful (e.g., "phân từ hai / past participle", "Subject-Verb Agreement")
+  - `examples` — Kept unchanged (already bilingual English + Vietnamese)
+  - `quiz.question` — Kept in English (unchanged)
+  - `quiz.explanation` — All 28 quiz explanations translated to Vietnamese
+- All 7 lessons updated:
+  1. More Tenses (Các thì tiếp theo) — 5 subtopics, 4 quiz questions
+  2. Subject-Verb Agreement (Sự hòa hợp chủ ngữ và động từ) — 5 subtopics, 4 quiz questions
+  3. Modal Verbs (Động từ khuyết thiếu) — 5 subtopics, 4 quiz questions
+  4. Comparison (So sánh) — 4 subtopics, 4 quiz questions
+  5. Conjunctions (Liên từ) — 3 subtopics, 4 quiz questions
+  6. Basic Adverbial Clauses (Mệnh đề trạng ngữ cơ bản) — 4 subtopics, 4 quiz questions
+  7. Conditionals (Câu điều kiện loại 0, 1, 2) — 3 subtopics, 4 quiz questions
+- File structure, imports, and exports preserved exactly
+- Lint passed with no errors
+- App running correctly
+
+Files Modified:
+- `src/lib/grammar-stage2.ts` — Complete rewrite of content/keyPoints/explanations to Vietnamese
+
+---
+Task ID: 11
+Agent: Content Developer
+Task: Add Vietnamese `content` field to every subtopic in Stage 3 and Stage 4 grammar data files
+
+Work Log:
+- Read both grammar data files and the worklog before starting
+- Confirmed the `content` field is already defined as optional (`content?: string`) in `grammar-types.ts` SubTopic interface
+- Added `content` field to ALL 26 subtopics in `/src/lib/grammar-stage3.ts`:
+  - Lesson 1: Câu bị động (4 subtopics) — passive voice in present/past tenses, with modals, special constructions
+  - Lesson 2: Câu tường thuật (5 subtopics) — tense changes, pronoun/adverb changes, statements, questions, commands
+  - Lesson 3: Mệnh đề quan hệ (4 subtopics) — relative pronouns, defining, non-defining, omission
+  - Lesson 4: Rút gọn mệnh đề quan hệ (3 subtopics) — V-ing, V-ed/pIII, to V
+  - Lesson 5: Câu điều kiện nâng cao (2 subtopics) — third conditional, mixed conditionals
+  - Lesson 6: Đảo ngữ trong câu điều kiện (2 subtopics) — Should/Had/Were inversion, Unless
+  - Lesson 7: Trạng từ nâng cao (3 subtopics) — types, order, with adjectives/nouns
+  - Lesson 8: Cụm động từ (3 subtopics) — separable, inseparable, common phrasal verbs
+- Added `content` field to ALL 27 subtopics in `/src/lib/grammar-stage4.ts`:
+  - Lesson 1: Past Modal Verbs (6 subtopics) — could have, might have, should have, must have, would have, needn't have
+  - Lesson 2: Noun Clauses (3 subtopics) — that-clause, wh-clause, subject/object/complement
+  - Lesson 3: Subjunctive & Special Structures (4 subtopics) — it's time, would rather, as if/as though, subjunctive after verbs
+  - Lesson 4: Advanced Inversion (4 subtopics) — negative adverbs, so/such...that, here/there/up/down, only
+  - Lesson 5: Cleft Sentences (3 subtopics) — It is/was...that, What...is/was, emphasis
+  - Lesson 6: Parallel Structure (3 subtopics) — and/or/but, correlative conjunctions, lists/comparisons
+  - Lesson 7: Advanced Punctuation (4 subtopics) — semicolon, colon, dash, parentheses
+- All content values are Vietnamese explanations (2-4 sentences each) as specified in the task
+- Properly escaped single quotes within content strings using `\'`
+- Fixed typo "thừ" → "thừa" in Needn't have content
+- No other fields were changed (title, titleVi, examples, keyPoints, quiz all preserved)
+- Lint passed with no errors
+- App running correctly at localhost:3000
+- Verified content field count: 26 in stage3, 27 in stage4 (matches expected totals)
+
+Files Modified:
+- `src/lib/grammar-stage3.ts` — Added `content` field to all 26 subtopics
+- `src/lib/grammar-stage4.ts` — Added `content` field to all 27 subtopics
+
+---
+Task ID: 13-b
+Agent: Content Developer
+Task: Create the second half of the TOEIC vocabulary data file (Topics 11-20)
+
+Work Log:
+- Read worklog.md and grammar-types.ts before starting
+- Confirmed VocabWord interface fields: id, word, phonetic, partOfSpeech, meaning, example, exampleVi
+- Confirmed VocabTopic interface fields: id, name, nameVi, words (VocabWord[])
+- Created `/src/lib/toeic-vocabulary-p2.ts` with 10 topics, 30 words each (300 words total):
+  - Topic 11: Legal & Contracts (Pháp lý & Hợp đồng) — toeic-11 — 30 words including agreement, clause, provision, breach, liability, indemnify, dispute, litigation, arbitration, settlement, compliance, regulation, statute, ordinance, jurisdiction, verdict, appeal, testimony, evidence, obligation, entitlement, terminate, valid, enforce, binding, liable, penalty, compensation, attorney, plaintiff
+  - Topic 12: Communication & Correspondence (Giao tiếp & Thư từ) — toeic-12 — 30 words including correspondence, memorandum, attachment, recipient, sender, forward, reply, confirm, acknowledge, notify, inform, remind, circulate, distribute, draft, revise, proofread, submit, endorse, authorize, dispatch, convey, clarify, concise, courtesy, formal, inquiry, comprehend, articulate, dictate
+  - Topic 13: Events & Conferences (Sự kiện & Hội nghị) — toeic-13 — 30 words including register, attend, venue, keynote, workshop, panel, session, participant, sponsor, exhibit, booth, networking, moderator, facilitate, accommodate, banquet, reception, seminar, symposium, delegate, demonstration, inauguration, commencement, ceremony, registration, organizer, agenda, attendee, plenary, conference
+  - Topic 14: Environment & Energy (Môi trường & Năng lượng) — toeic-14 — 30 words including emission, pollution, renewable, sustainable, conservation, recycle, waste, disposal, carbon, footprint, ecology, habitat, biodiversity, climate, solar, wind, efficient, alternative, greenhouse, compost, biodegradable, contaminant, preserve, ecosystem, drought, resource, harness, mitigate, depletion, vegetation
+  - Topic 15: Education & Training (Giáo dục & Đào tạo) — toeic-15 — 30 words including curriculum, syllabus, enrollment, prerequisite, credit, semester, tuition, scholarship, faculty, degree, diploma, certificate, workshop, seminar, internship, mentor, evaluate, assess, proficient, competent, qualification, accreditation, lecture, tutorial, graduate, undergraduate, alumni, campus, discipline, vocational
+  - Topic 16: Shopping & Commerce (Mua sắm & Thương mại) — toeic-16 — 30 words including purchase, bargain, discount, refund, exchange, receipt, coupon, wholesale, retail, merchandise, inventory, stock, shipment, delivery, order, catalog, browse, select, checkout, payment, installment, warranty, guarantee, premium, boutique, outlet, supplier, vendor, procure, commodity
+  - Topic 17: Insurance & Risk (Bảo hiểm & Rủi ro) — toeic-17 — 30 words including policy, premium, coverage, claim, deductible, beneficiary, indemnity, liability, risk, assess, underwrite, exclude, expire, renew, adjuster, casualty, loss, compensate, insure, provision, rider, term, annuity, peril, hazard, mitigate, probability, evaluate, broker, agent
+  - Topic 18: Media & Publishing (Truyền thông & Xuất bản) — toeic-18 — 30 words including publish, edition, circulation, subscriber, editorial, article, journalist, broadcast, coverage, press, release, review, critique, column, feature, headline, subscription, correspondent, podcast, medium, advertise, censorship, reporter, anchor, documentary, circulation, platform, outlet, newsletter, columnist
+  - Topic 19: Import & Export (Xuất nhập khẩu) — toeic-19 — 30 words including tariff, quota, trade, embargo, customs, duty, freight, shipment, container, port, harbor, bill, import, export, commerce, merchandise, consulate, embassy, sanction, logistics, carrier, forwarding, clearance, certificate, origin, documentation, compliance, regulation, inspection, manifest
+  - Topic 20: General Business (Kinh doanh chung) — toeic-20 — 30 words including opportunity, challenge, solution, implement, establish, achieve, prioritize, delegate, coordinate, facilitate, optimize, innovate, streamline, evaluate, allocate, consolidate, diversify, integrate, transition, transform, initiative, objective, benchmark, milestone, forecast, projection, outlook, perspective, strategy, trajectory
+- Each word includes all 7 required fields: id, word, phonetic, partOfSpeech, meaning, example, exampleVi
+- Vietnamese meanings are accurate and contextually appropriate for TOEIC/business context
+- All example sentences are in business/professional context
+- Used `import type { VocabTopic } from './grammar-types'` as specified
+- Exported as `export const toeicVocabularyP2: VocabTopic[]`
+- Fixed issue in Topic 15 word 'semester' where Vietnamese example accidentally included Chinese character — corrected to proper Vietnamese
+- Lint passed with no errors
+
+Files Created:
+- `src/lib/toeic-vocabulary-p2.ts` — TOEIC vocabulary data for topics 11-20 (300 words)
+
+---
+Task ID: 13-a
+Agent: Content Developer
+Task: Create the first half of the TOEIC vocabulary data file (10 topics, 300 words)
+
+Work Log:
+- Read worklog.md and grammar-types.ts to understand project context and VocabTopic/VocabWord interfaces
+- Created `/src/lib/toeic-vocabulary-p1.ts` with 10 TOEIC vocabulary topics (300 words total)
+- Uses `import type { VocabTopic } from './grammar-types'` as specified
+- Exports as `export const toeicVocabularyP1: VocabTopic[]`
+- Each word has all 7 required fields: id, word, phonetic, partOfSpeech, meaning, example, exampleVi
+- All 10 topics with 30 words each:
+  1. toeic-1: Office & Business (Văn phòng & Kinh doanh) — 30 words: meeting, agenda, schedule, deadline, appointment, conference, presentation, negotiate, contract, proposal, budget, revenue, profit, expense, invoice, receipt, client, colleague, supervisor, executive, department, branch, headquarters, subsidiary, corporation, partnership, merger, acquisition, turnover, portfolio
+  2. toeic-2: Human Resources (Nhân sự) — 30 words: recruit, applicant, resume, interview, hire, promote, resign, retire, salary, wage, bonus, commission, benefit, compensation, overtime, shift, performance, evaluation, qualification, experienced, skilled, trainee, employee, employer, dismissal, layoff, vacancy, probation, seniority, payroll
+  3. toeic-3: Finance & Banking (Tài chính & Ngân hàng) — 30 words: deposit, withdraw, balance, interest, loan, mortgage, credit, debt, invest, dividend, shareholder, stock, bond, exchange, currency, inflation, bankruptcy, collateral, asset, liability, capital, equity, profit, loss, transaction, savings, account, fund, portfolio, yield
+  4. toeic-4: Marketing & Sales (Tiếp thị & Bán hàng) — 30 words: advertisement, promotion, campaign, target, consumer, market, brand, launch, discount, coupon, wholesale, retail, bargain, commodity, demand, supply, distribution, competitor, strategy, survey, feedback, endorsement, commercial, brochure, slogan, warranty, guarantee, refund, exchange, clearance
+  5. toeic-5: Travel & Transportation (Du lịch & Giao thông) — 30 words: itinerary, reservation, departure, arrival, terminal, baggage, customs, immigration, transit, destination, accommodation, check-in, boarding, fare, commute, vehicle, freight, cargo, dispatch, shuttle, express, delay, cancel, route, passport, visa, excursion, tour, voyage, journey
+  6. toeic-6: Dining & Food (Ăn uống & Thực phẩm) — 30 words: appetizer, entree, dessert, beverage, cuisine, recipe, ingredient, portion, serving, cater, buffet, reservation, specialty, waiter, chef, nutrition, organic, preserve, flavor, delicious, appetizing, dine, gratuity, banquet, consume, takeaway, homemade, delicacy, refreshment, vegetarian
+  7. toeic-7: Technology & Computing (Công nghệ & Máy tính) — 30 words: software, hardware, database, network, server, download, upload, install, update, compatible, encrypt, backup, password, interface, browse, navigate, device, gadget, wireless, broadband, firewall, algorithm, program, troubleshoot, system, configure, peripheral, storage, cloud, bandwidth
+  8. toeic-8: Real Estate & Housing (Bất động sản & Nhà ở) — 30 words: property, lease, tenant, landlord, rent, mortgage, furnish, renovate, relocate, premises, facility, accommodation, architect, construction, blueprint, inspection, comply, zoning, appraisal, deed, equity, foreclosure, maintenance, occupancy, utilities, warehouse, complex, suburb, urban, residential
+  9. toeic-9: Health & Medical (Sức khỏe & Y tế) — 30 words: symptom, diagnosis, prescription, pharmacy, medication, therapy, surgery, recovery, chronic, acute, insurance, claim, coverage, deductible, physician, specialist, emergency, appointment, vaccine, allergy, infection, treatment, rehabilitation, wellness, checkup, patient, hospital, clinic, procedure, dose
+  10. toeic-10: Manufacturing & Production (Sản xuất & Chế tạo) — 30 words: factory, assembly, machinery, production, quality, standard, inspection, defect, output, capacity, inventory, warehouse, supply chain, raw material, manufacturer, fabricate, automate, assemble, component, durability, specification, tolerance, efficiency, streamline, procedure, compliance, regulate, precision, equipment, operate
+- Vietnamese meanings are accurate and contextually appropriate
+- All example sentences use business/professional context
+- Word IDs use format: t{topic}w{number} (e.g., t1w01, t2w15)
+- Also fixed syntax error in existing `/src/lib/toeic-vocabulary.ts` (missing closing `];`)
+- Lint passed with no errors
+- Verified: 10 topics, 300 total words
+
+Files Created:
+- `src/lib/toeic-vocabulary-p1.ts` — First half of TOEIC vocabulary data (10 topics, 300 words, 393 lines)
+
+Files Modified:
+- `src/lib/toeic-vocabulary.ts` — Fixed missing closing `];` bracket
+
+---
+Task ID: 14
+Agent: Frontend Developer
+Task: Build TOEIC vocabulary learning UI component and integrate into the English Grammar Learning website
+
+Work Log:
+- Created `/src/components/vocabulary-view.tsx` — Full vocabulary learning component:
+  - 'use client' component with VocabularyViewProps interface (onSelectLesson, onGoHome callbacks)
+  - Header section: "Từ vựng TOEIC" title with badge "600 từ", subtitle "20 chủ đề thi TOEIC thường gặp"
+  - Back button with ArrowLeft icon to return to home
+  - Search bar: Filters words by English word, Vietnamese meaning, or part of speech across all 20 topics
+  - Topic grid: 2-column grid (1 on mobile) with color-coded left borders (emerald, amber, rose, violet cycle)
+  - Each topic card shows: name (English + Vietnamese), word count badge, learned count badge, expand/collapse chevron
+  - When a topic is expanded:
+    - Card spans full width (sm:col-span-2)
+    - ScrollArea with max-h-96 for scrollable word list
+    - Each word shows: word + phonetic + part of speech badge, Vietnamese meaning (when collapsed), learned status indicator
+    - Click word to expand/collapse details
+  - Word detail card (when expanded):
+    - Large word + phonetic + part of speech badge
+    - Vietnamese meaning (bold)
+    - Example sentence with word highlighted using regex
+    - Vietnamese translation of example
+    - "Đánh dấu đã học" / "Đã học ✓" toggle button
+  - Stats bar at bottom: Total words, learned count, percentage circle
+  - Uses framer-motion AnimatePresence for smooth expand/collapse animations
+  - Dark mode compatible with dark: color variants
+  - Mobile responsive layout
+
+- Updated `/src/components/home-view.tsx`:
+  - Added `toeicVocabulary` import from `@/lib/toeic-vocabulary`
+  - Added `BookMarked` icon import from lucide-react
+  - Added `onShowVocabulary?: () => void` optional callback prop to HomeViewProps
+  - Added "Từ vựng TOEIC" section after "Lộ trình học" section (before Quick Stats):
+    - Section title with BookMarked icon: "Từ vựng TOEIC"
+    - Description: "600 từ vựng TOEIC thông dụng theo 20 chủ đề"
+    - "Xem tất cả" button with ArrowRight icon
+    - Preview grid: 4 topic cards with color-coded left borders, names, and word counts
+    - "Xem thêm 16 chủ đề khác" ghost button at bottom
+    - All cards/links trigger onShowVocabulary callback
+  - Section only renders when onShowVocabulary prop is provided
+
+- Updated `/src/app/page.tsx`:
+  - Added VocabularyView import from `@/components/vocabulary-view`
+  - Added BookMarked icon import from lucide-react
+  - Added cn utility import from `@/lib/utils`
+  - Added `showVocabulary` state with `useState(false)`
+  - Added `handleShowVocabulary` callback: resets activeStageId/activeLessonId, sets showVocabulary=true
+  - Updated `handleGoHome`: also resets showVocabulary to false
+  - Updated `handleSelectLesson`: also resets showVocabulary to false
+  - Added "Từ vựng" button in header with BookMarked icon (active state highlighted with bg-muted)
+  - Updated breadcrumb: shows "Từ vựng TOEIC" when showVocabulary is true
+  - Updated "Trang chủ" button: also shows when showVocabulary is true (not just activeLesson)
+  - Main content area: three-way conditional rendering:
+    1. activeLesson + activeStage → LessonView
+    2. showVocabulary → VocabularyView with onGoHome handler
+    3. default → HomeView with onShowVocabulary handler
+  - HomeView receives onShowVocabulary={handleShowVocabulary} prop
+
+- Lint passed with no errors
+- App running correctly at localhost:3000
+
+Files Created:
+- `src/components/vocabulary-view.tsx` — TOEIC vocabulary learning UI component
+
+Files Modified:
+- `src/components/home-view.tsx` — Added TOEIC vocabulary section with preview cards and onShowVocabulary prop
+- `src/app/page.tsx` — Integrated VocabularyView with state management, header button, and navigation

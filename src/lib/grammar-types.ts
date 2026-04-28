@@ -36,3 +36,20 @@ export interface Stage {
   description?: string;
   lessons: Lesson[];
 }
+
+export interface VocabWord {
+  id: string;
+  word: string;
+  phonetic: string;
+  partOfSpeech: string; // "n.", "v.", "adj.", "adv.", "prep.", "conj."
+  meaning: string; // Vietnamese meaning
+  example: string; // English example sentence
+  exampleVi: string; // Vietnamese translation of example
+}
+
+export interface VocabTopic {
+  id: string;
+  name: string;
+  nameVi: string;
+  words: VocabWord[];
+}

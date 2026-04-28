@@ -6,11 +6,14 @@ import { useProgress } from '@/hooks/use-progress'
 import { GrammarSidebar } from '@/components/grammar-sidebar'
 import { LessonView } from '@/components/lesson-view'
 import { HomeView } from '@/components/home-view'
+import { VocabularyView } from '@/components/vocabulary-view'
 import { ThemeToggle } from '@/components/theme-toggle'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet'
+import { cn } from '@/lib/utils'
 import {
   BookOpen,
+  BookMarked,
   GraduationCap,
   Home,
   Menu,
@@ -22,6 +25,7 @@ export default function HomePage() {
   const [activeStageId, setActiveStageId] = useState<string | null>(null)
   const [activeLessonId, setActiveLessonId] = useState<string | null>(null)
   const [sidebarOpen, setSidebarOpen] = useState(false)
+  const [showVocabulary, setShowVocabulary] = useState(false)
 
   const activeStage = useMemo(() => {
     if (!activeStageId) return null
@@ -48,12 +52,20 @@ export default function HomePage() {
   const handleSelectLesson = useCallback((stageId: string, lessonId: string) => {
     setActiveStageId(stageId)
     setActiveLessonId(lessonId)
+    setShowVocabulary(false)
     setSidebarOpen(false)
   }, [])
 
   const handleGoHome = useCallback(() => {
     setActiveStageId(null)
     setActiveLessonId(null)
+    setShowVocabulary(false)
+  }, [])
+
+  const handleShowVocabulary = useCallback(() => {
+    setActiveStageId(null)
+    setActiveLessonId(null)
+    setShowVocabulary(true)
   }, [])
 
   const handleNavigateLesson = useCallback((direction: 'prev' | 'next') => {
@@ -109,6 +121,8 @@ export default function HomePage() {
                 <span className="mx-2">/</span>
                 <span className="text-foreground font-medium">{activeLesson.title}</span>
               </>
+            ) : showVocabulary ? (
+              <span className="text-foreground font-medium">Từ vựng TOEIC</span>
             ) : (
               'Học Ngữ Pháp Tiếng Anh'
             )}
@@ -128,8 +142,17 @@ export default function HomePage() {
               </span>
             </div>
           )}
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={handleShowVocabulary}
+            className={cn('gap-1.5', showVocabulary && 'bg-muted')}
+          >
+            <BookMarked className="h-4 w-4" />
+            <span className="hidden sm:inline">Từ vựng</span>
+          </Button>
           <ThemeToggle />
-          {activeLesson && (
+          {(activeLesson || showVocabulary) && (
             <Button variant="ghost" size="sm" onClick={handleGoHome} className="gap-1.5">
               <Home className="h-4 w-4" />
               <span className="hidden sm:inline">Trang chủ</span>
@@ -171,11 +194,14 @@ export default function HomePage() {
               currentLessonIndex={currentLessonIndex}
               totalLessonsInStage={totalLessonsInStage}
             />
+          ) : showVocabulary ? (
+            <VocabularyView onGoHome={handleGoHome} />
           ) : (
             <HomeView
               stages={grammarData}
               progress={progress}
               onSelectLesson={handleSelectLesson}
+              onShowVocabulary={handleShowVocabulary}
             />
           )}
         </main>

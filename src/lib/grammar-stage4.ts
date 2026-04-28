@@ -15,6 +15,7 @@ export const stage4: Stage = {
         {
           title: 'Could have + V3',
           titleVi: 'Could have + V3',
+          content: 'Could have + V3 diễn tả khả năng trong quá khứ nhưng thực tế không xảy ra: \'lẽ ra có thể\'. Cũng dùng để phỏng đoán về quá khứ. Dạng phủ định: couldn\'t have + V3 = chắc chắn đã không thể.',
           examples: [
             {
               english: 'I could have gone to the party, but I decided to stay home.',
@@ -39,6 +40,7 @@ export const stage4: Stage = {
         {
           title: 'Might have + V3',
           titleVi: 'Might have + V3',
+          content: 'Might have + V3 diễn tả phỏng đoán về quá khứ với mức độ không chắc chắn: \'có thể đã\'. Khác với could have: might have thiên về phỏng đoán, could have thiên về khả năng không thực hiện.',
           examples: [
             {
               english: 'She might have left her phone at the office.',
@@ -63,6 +65,7 @@ export const stage4: Stage = {
         {
           title: 'Should have + V3',
           titleVi: 'Should have + V3',
+          content: 'Should have + V3 diễn tả sự hối tiếc hoặc phàn nàn về quá khứ: \'lẽ ra nên (nhưng đã không làm)\'. Shouldn\'t have + V3 = \'lẽ ra không nên (nhưng đã làm)\' — chỉ trích.',
           examples: [
             {
               english: 'You should have told me about the problem earlier.',
@@ -87,6 +90,7 @@ export const stage4: Stage = {
         {
           title: 'Must have + V3',
           titleVi: 'Must have + V3',
+          content: 'Must have + V3 diễn tả suy luận logic chắc chắn về quá khứ: \'chắc hẳn đã\'. Dùng khi có bằng chứng rõ ràng. KHÔNG dùng mustn\'t have — dùng can\'t have + V3 cho suy luận phủ định.',
           examples: [
             {
               english: 'You must have been exhausted after the marathon.',
@@ -111,6 +115,7 @@ export const stage4: Stage = {
         {
           title: 'Would have + V3',
           titleVi: 'Would have + V3',
+          content: 'Would have + V3 diễn tả kết quả giả định trong quá khứ: \'lẽ ra đã\'. Thường đi kèm câu điều kiện loại 3 hoặc but + lý do thực tế.',
           examples: [
             {
               english: 'I would have helped you, but I didn\'t know about the problem.',
@@ -135,6 +140,7 @@ export const stage4: Stage = {
         {
           title: 'Needn\'t have + V3',
           titleVi: 'Needn\'t have + V3',
+          content: 'Needn\'t have + V3 diễn tả hành động đã làm nhưng thực tế không cần thiết: \'đã không cần phải... (nhưng đã làm — thừa)\'. Khác với didn\'t need to: không cần và có thể đã không làm.',
           examples: [
             {
               english: 'You needn\'t have brought so much food. There was plenty at the party.',
@@ -194,6 +200,7 @@ export const stage4: Stage = {
         {
           title: 'That-clause',
           titleVi: 'Mệnh đề danh từ với That',
+          content: 'Mệnh đề danh từ với \'that\' (that-clause) có thể làm chủ ngữ, tân ngữ, hoặc bổ ngữ. Từ \'that\' có thể lược bỏ khi làm tân ngữ, nhưng không được bỏ khi làm chủ ngữ.',
           examples: [
             {
               english: 'That she passed the exam surprised everyone.',
@@ -218,6 +225,7 @@ export const stage4: Stage = {
         {
           title: 'Wh-clause',
           titleVi: 'Mệnh đề danh từ với Wh-words (what, where, when, why, how, whether/if)',
+          content: 'Mệnh đề danh từ với từ hỏi (wh-clause) dùng what (những gì), where (nơi mà), when (khi nào), why (tại sao), how (như thế nào), whether/if (có...hay không). Trật tự từ: S + V (không đảo như câu hỏi).',
           examples: [
             {
               english: 'What he said made me angry.',
@@ -246,6 +254,7 @@ export const stage4: Stage = {
         {
           title: 'Noun Clause as Subject, Object, and Complement',
           titleVi: 'Mệnh đề danh từ làm chủ ngữ, tân ngữ, bổ ngữ',
+          content: 'Mệnh đề danh từ có thể đóng vai trò chủ ngữ (đứng đầu câu), tân ngữ (sau động từ), hoặc bổ ngữ (sau động từ to be). Khi làm chủ ngữ, thường dùng cấu trúc \'It is...that...\' cho tự nhiên hơn.',
           examples: [
             {
               english: 'That the earth revolves around the sun is a scientific fact. (subject)',
@@ -315,6 +324,7 @@ export const stage4: Stage = {
         {
           title: 'It\'s (high) time + S + V-ed',
           titleVi: 'It\'s (high) time + S + V-ed',
+          content: 'It\'s (high/about) time + S + V2/ed: đã đến lúc ai đó phải làm gì (nhưng chưa làm). V2/ed ở đây là giả định (subjunctive), không phải thì quá khứ. It\'s time + to V: đã đến lúc làm gì (chung chung).',
           examples: [
             {
               english: 'It\'s time you went to bed.',
@@ -339,6 +349,7 @@ export const stage4: Stage = {
         {
           title: 'Would rather + S + V',
           titleVi: 'Would rather + S + V',
+          content: 'Would rather + S + V2/ed: muốn ai đó làm gì (giả định, trái thực tế hiện tại). Would rather + S + hadn\'t + V3: muốn ai đó đã không làm gì (quá khứ). Would rather + V-bare: thà làm gì (cùng chủ ngữ).',
           examples: [
             {
               english: 'I would rather you came tomorrow instead of today.',
@@ -363,6 +374,7 @@ export const stage4: Stage = {
         {
           title: 'As if / As though',
           titleVi: 'As if / As though (như thể là)',
+          content: 'As if / As though (như thể là): + V2/ed (giả định trái hiện tại, dùng \'were\' cho mọi ngôi), + had V3 (giả định trái quá khứ), + hiện tại (có thể xảy ra thật). As if và as though hoàn toàn đồng nghĩa.',
           examples: [
             {
               english: 'She acts as if she were the boss.',
@@ -391,6 +403,7 @@ export const stage4: Stage = {
         {
           title: 'Subjunctive after verbs of request',
           titleVi: 'Động từ yêu cầu + that + S + V-bare (suggest, recommend, insist, demand, require)',
+          content: 'Sau các động từ yêu cầu/giới thiệu (suggest, recommend, insist, demand, require, propose) + that + S + V-bare (nguyên mẫu không \'to\'). Bị động: that + S + be + V3. Phủ định: that + S + not + V-bare.',
           examples: [
             {
               english: 'The doctor suggested that she take more rest.',
@@ -455,6 +468,7 @@ export const stage4: Stage = {
         {
           title: 'Inversion with Negative Adverbs',
           titleVi: 'Đảo ngữ với trạng từ phủ định (Never, Rarely, Seldom, Hardly, No sooner)',
+          content: 'Khi câu bắt đầu bằng trạng từ phủ định (Never, Rarely, Seldom, Hardly, No sooner), đảo trợ động từ lên trước chủ ngữ. Hardly had S + V3 + when...: vừa mới...thì. No sooner had S + V3 + than...: vừa mới...thì.',
           examples: [
             {
               english: 'Never have I seen such a beautiful sunset.',
@@ -483,6 +497,7 @@ export const stage4: Stage = {
         {
           title: 'Inversion with So/Such...that',
           titleVi: 'Đảo ngữ với so sánh (So...that, Such...that)',
+          content: 'Đảo ngữ với so...that và such...that để nhấn mạnh: So + adj/adv + trợ động từ + S + that...; Such + (a/an) + N + trợ động từ + S + that... Cấu trúc này trang trọng, thường dùng trong văn viết.',
           examples: [
             {
               english: 'So beautiful was the sunset that we stood there in awe.',
@@ -507,6 +522,7 @@ export const stage4: Stage = {
         {
           title: 'Inversion with Here/There/Up/Down',
           titleVi: 'Đảo ngữ với here/there/up/down',
+          content: 'Đảo ngữ với here/there/up/down + V + S (khi S là danh từ): Here comes the bus! Nếu S là đại từ thì KHÔNG đảo: Here it comes. Dùng chủ yếu trong văn nói và miêu tả sinh động.',
           examples: [
             {
               english: 'Here comes the bus!',
@@ -535,6 +551,7 @@ export const stage4: Stage = {
         {
           title: 'Inversion with Only',
           titleVi: 'Đảo ngữ với only (Only then, Only when, Only after)',
+          content: 'Đảo ngữ với only + then/when/after/later/by: Only + trợ động từ + S + V trong mệnh đề chính. Only when/by + V-ing: chỉ khi nào/bằng cách nào mới. Chỉ đảo ở mệnh đề chính, không đảo ở mệnh đề phụ.',
           examples: [
             {
               english: 'Only then did I understand what she meant.',
@@ -609,6 +626,7 @@ export const stage4: Stage = {
         {
           title: 'It is/was...that...',
           titleVi: 'Câu chẻ với It is/was...that...',
+          content: 'Câu chẻ với It is/was + focus + that/who + phần còn lại. Dùng để nhấn mạnh một phần của câu (người, vật, nơi chốn, thời gian). Who: nhấn mạnh người; That: nhấn mạnh cả người và vật.',
           examples: [
             {
               english: 'It was John who broke the window.',
@@ -633,6 +651,7 @@ export const stage4: Stage = {
         {
           title: 'What...is/was...',
           titleVi: 'Câu chẻ với What...is/was...',
+          content: 'Câu chẻ với What + S + V + is/was + focus. Nhấn mạnh thông tin ở cuối câu. Phần \'What + S + V\' làm chủ ngữ. Động từ sau is/was có thể là V-bare, to V, hoặc danh từ.',
           examples: [
             {
               english: 'What I need is a good night\'s sleep.',
@@ -657,6 +676,7 @@ export const stage4: Stage = {
         {
           title: 'Cleft Sentences for Emphasis',
           titleVi: 'Câu chẻ dùng để nhấn mạnh',
+          content: 'Câu chẻ dùng để nhấn mạnh: It wasn\'t until...that... (mãi cho đến khi...mới...), It is/was + N + that (nhấn mạnh danh từ), What + S + V + is (nhấn mạnh hành động/sự việc). Dùng trong văn nói và viết để tạo nhấn mạnh.',
           examples: [
             {
               english: 'I didn\'t realize the importance of family until I became a parent. → It wasn\'t until I became a parent that I realized the importance of family.',
@@ -726,6 +746,7 @@ export const stage4: Stage = {
         {
           title: 'Parallel with and/or/but',
           titleVi: 'Song song với and/or/but',
+          content: 'Cấu trúc song song với and/or/but: các thành phần nối phải cùng dạng ngữ pháp. Danh từ + and + danh từ; V-ing + and + V-ing; tính từ + and + tính từ. Không song song gây hiểu lầm.',
           examples: [
             {
               english: 'She likes reading, writing, and swimming. (V-ing, V-ing, V-ing)',
@@ -750,6 +771,7 @@ export const stage4: Stage = {
         {
           title: 'Parallel with Correlative Conjunctions',
           titleVi: 'Song song với both...and / not only...but also / either...or / neither...nor',
+          content: 'Cấu trúc song song với liên từ tương quan (both...and, not only...but also, either...or, neither...nor): A và B phải cùng dạng ngữ pháp. Chủ ngữ: neither A nor B → động từ chia theo B (nguyên tắc gần).',
           examples: [
             {
               english: 'Both the teacher and the students were excited.',
@@ -779,6 +801,7 @@ export const stage4: Stage = {
         {
           title: 'Parallel in Lists and Comparisons',
           titleVi: 'Song song trong danh sách và so sánh',
+          content: 'Cấu trúc song song trong danh sách (tất cả các mục phải cùng dạng) và so sánh (so sánh cái gì với cái cùng loại). Sai: \'intelligence and to be kind\' → Đúng: \'intelligence and kindness\'.',
           examples: [
             {
               english: 'The new model is faster, lighter, and more efficient than the old one.',
@@ -853,6 +876,7 @@ export const stage4: Stage = {
         {
           title: 'Semicolon (;)',
           titleVi: 'Chấm phẩy (Semicolon)',
+          content: 'Dấu chấm phẩy (;) nối hai câu độc lập có quan hệ chặt chẽ, thay vì dùng dấu chấm. Dùng trước conjunctive adverbs (however, therefore, moreover...). Phân tách các mục trong danh sách phức tạp.',
           examples: [
             {
               english: 'I have a big test tomorrow; I can\'t go out tonight.',
@@ -877,6 +901,7 @@ export const stage4: Stage = {
         {
           title: 'Colon (:)',
           titleVi: 'Hai chấm (Colon)',
+          content: 'Dấu hai chấm (:) dùng để giới thiệu danh sách, lời giải thích, hoặc định nghĩa. Phải đứng sau một câu hoàn chỉnh. Dùng trong thư trang trọng (Dear Sir:) và chia tỷ lệ (3:1).',
           examples: [
             {
               english: 'There are three primary colors: red, blue, and yellow.',
@@ -901,6 +926,7 @@ export const stage4: Stage = {
         {
           title: 'Dash (—)',
           titleVi: 'Dấu gạch ngang (Dash)',
+          content: 'Dấu gạch ngang (—) dùng để nhấn mạnh thông tin bổ sung, thay thế dấu phẩy hoặc dấu ngoặc đơn. Dấu gạch ngang dài (em dash) phổ biến hơn dấu gạch ngang ngắn (en dash) trong văn viết.',
           examples: [
             {
               english: 'She finally decided — after much deliberation — to accept the job.',
@@ -925,6 +951,7 @@ export const stage4: Stage = {
         {
           title: 'Parentheses ()',
           titleVi: 'Dấu ngoặc đơn (Parentheses)',
+          content: 'Dấu ngoặc đơn (( )) dùng để thêm thông tin bổ sung không thiết yếu, giải thích thuật ngữ, hoặc thêm thông tin tham chiếu. Nội dung trong ngoặc không ảnh hưởng ngữ pháp câu.',
           examples: [
             {
               english: 'The conference (which was held in Vienna) attracted over 500 participants.',

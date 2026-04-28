@@ -15,6 +15,7 @@ export const stage3: Stage = {
         {
           title: 'Passive Voice in Present Tenses',
           titleVi: 'Câu bị động các thì hiện tại',
+          content: 'Câu bị động ở các thì hiện tại dùng khi muốn nhấn mạnh vào đối tượng nhận hành động thay vì người thực hiện. Cấu trúc chung: bổ trợ từ \'to be\' + phân từ hai (V3/ed) của động từ chính.',
           examples: [
             {
               english: 'The book is read by many students.',
@@ -43,6 +44,7 @@ export const stage3: Stage = {
         {
           title: 'Passive Voice in Past Tenses',
           titleVi: 'Câu bị động các thì quá khứ',
+          content: 'Tương tự thì hiện tại, câu bị động ở các thì quá khứ nhấn mạnh vào đối tượng nhận hành động trong quá khứ. Bổ trợ từ \'to be\' chia ở thì quá khứ (was/were).',
           examples: [
             {
               english: 'The painting was stolen last night.',
@@ -71,6 +73,7 @@ export const stage3: Stage = {
         {
           title: 'Passive Voice with Modal Verbs',
           titleVi: 'Câu bị động với động từ khuyết thiếu',
+          content: 'Câu bị động với động từ khuyết thiếu: Động từ khuyết thiếu + be + V3/ed. Dùng khi muốn diễn tả nghĩa bị động kèm theo khả năng, sự bắt buộc, hoặc lời khuyên.',
           examples: [
             {
               english: 'The problem can be solved easily.',
@@ -98,6 +101,7 @@ export const stage3: Stage = {
         {
           title: 'Special Passive Constructions',
           titleVi: 'Câu bị động đặc biệt (double passive, verbs with two objects)',
+          content: 'Một số cấu trúc bị động đặc biệt: câu bị động với động từ có hai tân ngữ (give, send, show...) và cấu trúc bị động kép (double passive) như \'is said to be\', \'is believed to have done\'.',
           examples: [
             {
               english: 'She was given a scholarship by the university.',
@@ -181,6 +185,7 @@ export const stage3: Stage = {
         {
           title: 'Tense Changes in Reported Speech',
           titleVi: 'Đổi thì (Tense changes)',
+          content: 'Khi tường thuật lại câu nói của ai đó, thường cần lùi thì (tense backshift): Present Simple → Past Simple, Present Continuous → Past Continuous, Present Perfect → Past Perfect, will → would, can → could.',
           examples: [
             {
               english: '"I live in London." → He said he lived in London.',
@@ -211,6 +216,7 @@ export const stage3: Stage = {
         {
           title: 'Pronoun and Adverb Changes',
           titleVi: 'Đổi đại từ và trạng từ',
+          content: 'Ngoài việc lùi thì, cần đổi đại từ nhân xưng (I → he/she), trạng từ nơi chốn (here → there), và trạng từ thời gian (yesterday → the day before, tomorrow → the next day, now → then).',
           examples: [
             {
               english: '"I will help you." → He said he would help me.',
@@ -235,6 +241,7 @@ export const stage3: Stage = {
         {
           title: 'Reported Statements',
           titleVi: 'Câu tường thuật câu kể',
+          content: 'Câu tường thuật câu kể dùng cấu trúc: S + said (that) + clause hoặc S + told + O + (that) + clause. Từ \'that\' có thể lược bỏ.',
           examples: [
             {
               english: '"I enjoy reading books." → He said (that) he enjoyed reading books.',
@@ -259,6 +266,7 @@ export const stage3: Stage = {
         {
           title: 'Reported Questions',
           titleVi: 'Câu tường thuật câu hỏi',
+          content: 'Câu tường thuật câu hỏi: Câu hỏi Wh- giữ nguyên từ hỏi, đổi trật tự từ thành câu kể. Câu hỏi Yes/No thêm if/whether, đổi trật tự từ.',
           examples: [
             {
               english: '"Where do you live?" → He asked me where I lived.',
@@ -287,6 +295,7 @@ export const stage3: Stage = {
         {
           title: 'Reported Commands and Requests',
           titleVi: 'Câu tường thuật câu mệnh lệnh/yêu cầu',
+          content: 'Câu tường thuật câu mệnh lệnh/yêu cầu dùng cấu trúc: told/asked/ordered + O + to V (khẳng định) hoặc told/asked/ordered + O + not to V (phủ định).',
           examples: [
             {
               english: '"Close the door." → He told me to close the door.',
@@ -366,6 +375,7 @@ export const stage3: Stage = {
         {
           title: 'Relative Pronouns',
           titleVi: 'Đại từ quan hệ (who, whom, which, that, whose)',
+          content: 'Đại từ quan hệ thay thế danh từ đứng trước nó và nối mệnh đề quan hệ với mệnh đề chính: who (người, chủ ngữ), whom (người, tân ngữ), which (vật), that (người/vật), whose (sở hữu).',
           examples: [
             {
               english: 'The woman who lives next door is a doctor.',
@@ -395,6 +405,7 @@ export const stage3: Stage = {
         {
           title: 'Defining Relative Clauses',
           titleVi: 'Mệnh đề quan hệ xác định (Defining)',
+          content: 'Mệnh đề quan hệ xác định (defining) giới hạn nghĩa của danh từ đứng trước — không có nó thì câu không rõ nghĩa. Không dùng dấu phẩy. Có thể dùng \'that\'.',
           examples: [
             {
               english: 'The student who gets the highest score will receive a scholarship.',
@@ -419,6 +430,7 @@ export const stage3: Stage = {
         {
           title: 'Non-defining Relative Clauses',
           titleVi: 'Mệnh đề quan hệ không xác định (Non-defining)',
+          content: 'Mệnh đề quan hệ không xác định (non-defining) cung cấp thông tin bổ sung — có thể lược bỏ mà câu vẫn rõ nghĩa. Phải dùng dấu phẩy. KHÔNG dùng \'that\'.',
           examples: [
             {
               english: 'My father, who is 60 years old, loves gardening.',
@@ -443,6 +455,7 @@ export const stage3: Stage = {
         {
           title: 'Omission of Relative Pronouns',
           titleVi: 'Lược bỏ đại từ quan hệ (who/whom/which/that làm tân ngữ)',
+          content: 'Có thể lược bỏ đại từ quan hệ khi nó làm tân ngữ trong mệnh đề xác định: The man (whom) I saw... Không lược bỏ khi làm chủ ngữ hoặc trong mệnh đề không xác định.',
           examples: [
             {
               english: 'The man (whom/that) I saw at the party is a singer.',
@@ -517,6 +530,7 @@ export const stage3: Stage = {
         {
           title: 'Reduction with V-ing (Present Participle)',
           titleVi: 'Rút gọn bằng V-ing (present participle)',
+          content: 'Khi mệnh đề quan hệ mang nghĩa chủ động, có thể rút gọn bằng V-ing (present participle): bỏ đại từ quan hệ + be, giữ V-ing. Nếu không có \'be\', đổi động từ thường thành V-ing.',
           examples: [
             {
               english: 'The man who is standing by the door is my uncle. → The man standing by the door is my uncle.',
@@ -540,6 +554,7 @@ export const stage3: Stage = {
         {
           title: 'Reduction with V-ed/Past Participle',
           titleVi: 'Rút gọn bằng V-ed/pIII (past participle)',
+          content: 'Khi mệnh đề quan hệ mang nghĩa bị động, rút gọn bằng V3/ed (past participle): bỏ đại từ quan hệ + be, giữ V3/ed. Phân từ hai thể hiện nghĩa bị động.',
           examples: [
             {
               english: 'The vase which was broken yesterday cannot be repaired. → The vase broken yesterday cannot be repaired.',
@@ -563,6 +578,7 @@ export const stage3: Stage = {
         {
           title: 'Reduction with To V (Infinitive)',
           titleVi: 'Rút gọn bằng to V (infinitive)',
+          content: 'Dùng \'to V\' khi mệnh đề quan hệ đứng sau: the first, the last, the only, the second... hoặc khi mang nghĩa mục đích/bổn phận. Bị động: to be V3.',
           examples: [
             {
               english: 'He is the first man who reached the summit. → He is the first man to reach the summit.',
@@ -641,6 +657,7 @@ export const stage3: Stage = {
         {
           title: 'Third Conditional',
           titleVi: 'Câu điều kiện loại 3 (Third Conditional)',
+          content: 'Câu điều kiện loại 3 diễn tả điều kiện không thể xảy ra trong quá khứ. Mệnh đề If dùng quá khứ hoàn thành (had + V3), mệnh đề chính dùng would/could/might + have + V3. Thường dùng để tiếc nuối.',
           examples: [
             {
               english: 'If I had studied harder, I would have passed the exam.',
@@ -665,6 +682,7 @@ export const stage3: Stage = {
         {
           title: 'Mixed Conditionals',
           titleVi: 'Câu điều kiện hỗn hợp (Mixed Conditionals)',
+          content: 'Câu điều kiện hỗn hợp kết hợp thì của hai mệnh đề khác loại: Loại 1: If + had V3 (quá khứ), would + V (hiện tại) — điều kiện quá khứ, kết quả hiện tại. Loại 2: If + V2/ed (hiện tại), would have V3 (quá khứ) — điều kiện hiện tại, kết quả quá khứ.',
           examples: [
             {
               english: 'If I had gone to medical school, I would be a doctor now.',
@@ -743,6 +761,7 @@ export const stage3: Stage = {
         {
           title: 'Inversion with If Type 1-2-3',
           titleVi: 'Đảo ngữ với If loại 1-2-3 (Should/Had/Were)',
+          content: 'Trong văn trang trọng, có thể bỏ \'If\' và đảo trợ động từ lên trước chủ ngữ: Loại 1: Should + S + V; Loại 2: Were + S + to V; Loại 3: Had + S + V3.',
           examples: [
             {
               english: 'If you should need help, please call me. → Should you need help, please call me.',
@@ -772,6 +791,7 @@ export const stage3: Stage = {
         {
           title: 'Inversion with Unless',
           titleVi: 'Đảo ngữ với Unless',
+          content: 'Unless = If...not (trừ khi). Có thể diễn đạt lại bằng If + negative. Trong văn trang trọng có thể dùng: Should + S + not + V thay cho Unless.',
           examples: [
             {
               english: 'Unless you study hard, you will fail the exam. → Study hard, or you will fail the exam.',
@@ -846,6 +866,7 @@ export const stage3: Stage = {
         {
           title: 'Types of Adverbs',
           titleVi: 'Phân loại trạng từ (manner, place, time, frequency, degree)',
+          content: 'Trạng từ được phân loại theo chức năng: cách thức (manner — nhanh, chậm, đẹp...), nơi chốn (place — đây, đó, ngoài...), thời gian (time — hôm qua, ngay bây giờ...), tần suất (frequency — luôn, thường, không bao giờ...), mức độ (degree — rất, khá, cực kỳ...).',
           examples: [
             {
               english: 'She sings beautifully. (manner)',
@@ -879,6 +900,7 @@ export const stage3: Stage = {
         {
           title: 'Order of Adverbs',
           titleVi: 'Thứ tự trạng từ (manner - place - time)',
+          content: 'Khi có nhiều trạng từ cùng xuất hiện trong câu, thứ tự chuẩn là: Cách thức → Nơi chốn → Thời gian. Ví dụ: She sang beautifully (cách thức) at the concert (nơi chốn) last night (thời gian).',
           examples: [
             {
               english: 'She sang beautifully at the concert last night.',
@@ -903,6 +925,7 @@ export const stage3: Stage = {
         {
           title: 'Adverbs with Adjectives and Nouns',
           titleVi: 'Trạng từ với tính từ/danh từ',
+          content: 'Trạng từ bổ nghĩa cho tính từ và danh từ: rất (very) + tính từ, khá (quite) + tính từ, hầu như (almost) + danh từ số nhiều. Vị trí: đứng trước từ loại mà nó bổ nghĩa.',
           examples: [
             {
               english: 'She is incredibly brave.',
@@ -976,6 +999,7 @@ export const stage3: Stage = {
         {
           title: 'Separable Phrasal Verbs',
           titleVi: 'Cụm động từ tách được (Separable)',
+          content: 'Cụm động từ tách được (separable): tân ngữ có thể đứng giữa động từ và giới từ/trạng từ. Ví dụ: turn on the light = turn the light on. Nếu tân ngữ là đại từ thì PHẢI đứng giữa: turn it on (không nói: turn on it).',
           examples: [
             {
               english: 'Please turn on the light. / Please turn the light on.',
@@ -999,6 +1023,7 @@ export const stage3: Stage = {
         {
           title: 'Inseparable Phrasal Verbs',
           titleVi: 'Cụm động từ không tách được (Inseparable)',
+          content: 'Cụm động từ không tách được (inseparable): tân ngữ LUÔN đứng sau cụm động từ, không thể chèn vào giữa. Ví dụ: look after the children (không nói: look the children after).',
           examples: [
             {
               english: 'She looks after her younger brother. (NOT: looks her younger brother after)',
@@ -1022,6 +1047,7 @@ export const stage3: Stage = {
         {
           title: 'Common Phrasal Verbs',
           titleVi: 'Cụm động từ thông dụng',
+          content: 'Các cụm động từ thông dụng trong tiếng Anh: bring up (nuôi dưỡng, nêu ra), give up (từ bỏ), look after (chăm sóc), put off (trì hoãn), take off (cất cánh, cởi ra), turn on (bật), turn off (tắt), carry out (thực hiện), come across (tình cờ gặp), get along (hòa thuận).',
           examples: [
             {
               english: 'She brought up three children on her own.',
